@@ -1,0 +1,8 @@
+{
+  "appId": "com.inkubator.ayam",
+  "appName": "Inkubator Ayam",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
